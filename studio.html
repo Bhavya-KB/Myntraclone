@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>studio</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./index.html">
+    <link rel="stylesheet" href="./bag.html">
+    <link rel="stylesheet" href="./wishlist.html">
+     <!-- bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+
+  <!-- fontawsome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- favicon -->
+  <link rel="shortcut icon"
+    href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1fv8bHawmnXUEtWIkZgedAJT5NnI24ufXvw&s"
+    type="image/x-icon">
+</head>
+<body>
+     <nav class="navbar navbar-expand-lg fixed-top ">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/Myntra_Logo.png"
+          alt="Logo" width="40" height="30" class="d-inline-block align-text-top ">
+
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 nav-underline ">
+          <!-- <li class="nav-item">
+                        <a style="color: black;" class="nav-link" href="#">Men</a>
+                    </li> -->
+          <!-- men -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="#" id="menDropdown" role="button">
+              Men
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Women -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="#" id="menDropdown" role="button">
+              Women
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- kids -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="#" id="menDropdown" role="button">
+              Kids
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Home -->
+          <li class="nav-item dropdown mega-dropdown homess">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="#" id="menDropdown" role="button">
+              Home Living
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+         
+
+          <!-- Studio -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="#" id="menDropdown" role="button">
+              Studio
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+         
+
+        </ul>
+
+        <form class="d-flex">
+          <input class="form-control me-2" type="search" placeholder="Search for products" aria-label="Search">
+        </form>
+
+        <ul class="navbar-nav ">
+
+
+<!-- wishlist -->
+
+          <li class="nav-item">
+            <a style="color: black;" class="nav-link" href="./wishlist.html">
+              <i class="fa-regular fa-heart"></i><br>
+              Wishlist
+            </a>
+          </li>
+          <!-- bag -->
+          <li class="nav-item">
+            <a style="color: black;" class="nav-link" href="./bag.html">
+              <i class="fa-solid fa-bag-shopping"></i><br>
+              Bag
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- reels -->
+   
+    <!-- Studio Section -->
+    <div class="studio-wrapper  py-5">
+        <!-- Fixed Header -->
+        <div class="container-fluid studio-header fixed-top bg-white p-4 mt-4   d-flex justify-content-between align-items-center shadow-sm" style="z-index: 1000; top: 56px;">
+            <div class="d-flex align-items-center">
+                <i class="fa-solid fa-arrow-left me-2"></i>
+                <span class="fw-semibold">Studio</span>
+            </div>
+            <div>
+                <i class="fa-regular fa-bookmark me-3"></i>
+                <i class="fa-solid fa-gear me-3"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+
+        <!-- Scrollable Posts -->
+        <div class="post-feed" style="margin-top: 100px;"> <!-- Adjusted margin for fixed navbar and header -->
+            <!-- Post 1 -->
+            <div class="studio-post mb-4">
+                <div class="profile-section d-flex align-items-center">
+                    <img src="https://i.pravatar.cc/100?img=10" alt="User" style="width: 40px; height: 40px; border-radius: 50%;">
+                    <div class="ms-2">
+                        <div class="profile-name fw-bold">Meghatiwari23</div>
+                        <div class="post-time text-muted">Jul 25, 2025 at 3:38 PM</div>
+                    </div>
+                    <span class="badge bg-primary ms-auto px-2 py-1 rounded-pill">New Posts</span>
+                </div>
+                <div class="video-container mt-2">
+                    <video autoplay muted loop playsinline style="width: 100%; height: auto;">
+                        <source src="./media/700_F_1066634714_ZZYeVBNqVyNTfQrGmaQaR5mfySeqrSXW_ST.mp4" type="video/mp4" />
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <!-- Product List with Button -->
+                <div class="d-flex align-items-center gap-2 mt-3">
+                    <div class="shop-all-btn btn btn-outline-danger btn-sm">
+                        <i class="fas fa-bag-shopping "></i> SHOP ALL
+                    </div>
+                    <div class="scrollable-products d-flex overflow-auto py-2" style="gap: 10px;">
+                        <div class="product-card" style="min-width: 120px;">
+                            <img src="https://d3v4qpjzw4kz8j.cloudfront.net/optimise/IMG_6938.jpeg?height=440&quality=80&signature=7b93a6f5cec24983e454a599fe0a432d5a2bab217e51c579e1539043f0571436&src0=uploads%2Fproduct_image%2Fphoto%2F6676bd78e682515d0df6b59a%2FIMG_6938.jpg&version=20221026&watermark=false&width=275" alt="" style="width: 100%; height: 120px; object-fit: cover;">
+                            <div class="product-name text-center">Blinkin</div>
+                            <div class="product-price text-center">₹399 <del>₹1,680</del></div>
+                            <div class="product-discount text-danger text-center">₹1281 OFF</div>
+                            <div class="product-rating text-center">⭐ 4.4</div>
+                        </div>
+                        <div class="product-card" style="min-width: 120px;">
+                            <img src="https://d3v4qpjzw4kz8j.cloudfront.net/optimise/IMG_6938.jpeg?height=440&quality=80&signature=7b93a6f5cec24983e454a599fe0a432d5a2bab217e51c579e1539043f0571436&src0=uploads%2Fproduct_image%2Fphoto%2F6676bd78e682515d0df6b59a%2FIMG_6938.jpg&version=20221026&watermark=false&width=275" alt="" style="width: 100%; height: 120px; object-fit: cover;">
+                            <div class="product-name text-center">CHKOKKO</div>
+                            <div class="product-price text-center">₹599 <del>₹1,995</del></div>
+                            <div class="product-discount text-danger text-center">70% OFF</div>
+                        </div>
+                        <div class="product-card" style="min-width: 120px;">
+                            <img src="https://d3v4qpjzw4kz8j.cloudfront.net/optimise/IMG_6938.jpeg?height=440&quality=80&signature=7b93a6f5cec24983e454a599fe0a432d5a2bab217e51c579e1539043f0571436&src0=uploads%2Fproduct_image%2Fphoto%2F6676bd78e682515d0df6b59a%2FIMG_6938.jpg&version=20221026&watermark=false&width=275" alt="" style="width: 100%; height: 120px; object-fit: cover;">
+                            <div class="product-name text-center">CHKOKKO</div>
+                            <div class="product-price text-center">₹599 <del>₹1,995</del></div>
+                            <div class="product-discount text-danger text-center">70% OFF</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Actions -->
+                <div class="actions d-flex mt-2">
+                    <i class="far fa-heart me-3"></i>
+                    <i class="fas fa-share-alt me-3"></i>
+                    <i class="far fa-bookmark ms-auto"></i>
+                </div>
+                <!-- Description -->
+                <div class="post-description mt-2">
+                    Never doubt your own taste. Whatever you fancy deep in your heart will never be out of style. 
+                    <span class="hashtags text-primary">#womenfashion #womencasualwear #womenstyle #trendingnow</span>
+                </div>
+            </div>
+
+            <!-- Post 2 -->
+            <div class="studio-post mb-4">
+                <div class="profile-section d-flex align-items-center">
+                    <img src="https://i.pravatar.cc/100?img=15" alt="User" style="width: 40px; height: 40px; border-radius: 50%;">
+                    <div class="ms-2">
+                        <div class="profile-name fw-bold">StyleQueen</div>
+                        <div class="post-time text-muted">Jul 20, 2025 at 2:00 PM</div>
+                    </div>
+                    <span class="badge bg-primary ms-auto px-2 py-1 rounded-pill">New Posts</span>
+                </div>
+                <div class="video-container mt-2">
+                    <img src="https://5.imimg.com/data5/RJ/KK/TN/SELLER-27422694/straight-cotton-kurti-500x500.jpg" alt="Styled Post" style="width: 100%; height: auto;">
+                </div>
+                <!-- Product List with Button -->
+                <div class="d-flex align-items-center  mt-3">
+                    <div class="shop-all-btn btn btn-outline-danger btn-sm">
+                        <i class="fas fa-bag-shopping"></i> SHOP ALL
+                    </div>
+                    <div class="scrollable-products d-flex overflow-auto py-2" style="gap: 10px;">
+                        <div class="product-card" style="min-width: 120px;">
+                            <img src="https://5.imimg.com/data5/SELLER/Default/2022/2/DK/PY/YH/146072636/lifestyle-vol-4-by-pk-4001-to-4020-rayon-full-stiched-kurtis-500x500.jpeg" alt="" style="width: 100%; height: 120px; object-fit: cover;">
+                            <div class="product-name text-center">Blinkin</div>
+                            <div class="product-price text-center">₹399 <del>₹1,680</del></div>
+                            <div class="product-discount text-danger text-center">₹1281 OFF</div>
+                            <div class="product-rating text-center">⭐ 4.4</div>
+                        </div>
+                        <div class="product-card" style="min-width: 120px;">
+                            <img src="https://5.imimg.com/data5/SELLER/Default/2022/2/DK/PY/YH/146072636/lifestyle-vol-4-by-pk-4001-to-4020-rayon-full-stiched-kurtis-500x500.jpeg" alt="" style="width: 100%; height: 120px; object-fit: cover;">
+                            <div class="product-name text-center">CHKOKKO</div>
+                            <div class="product-price text-center">₹599 <del>₹1,995</del></div>
+                            <div class="product-discount text-danger text-center">70% OFF</div>
+                        </div>
+                        <div class="product-card" style="min-width: 120px;">
+                            <img src="https://5.imimg.com/data5/SELLER/Default/2022/2/DK/PY/YH/146072636/lifestyle-vol-4-by-pk-4001-to-4020-rayon-full-stiched-kurtis-500x500.jpeg" alt="" style="width: 100%; height: 120px; object-fit: cover;">
+                            <div class="product-name text-center">CHKOKKO</div>
+                            <div class="product-price text-center">₹599 <del>₹1,995</del></div>
+                            <div class="product-discount text-danger text-center">70% OFF</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Actions -->
+                <div class="actions d-flex mt-2">
+                    <i class="far fa-heart me-3"></i>
+                    <i class="fas fa-share-alt me-3"></i>
+                    <i class="far fa-bookmark ms-auto"></i>
+                </div>
+                <!-- Description -->
+                <div class="post-description mt-2">
+                    Never doubt your own taste. Whatever you fancy deep in your heart will never be out of style. 
+                    <span class="hashtags text-primary">#womenfashion #womencasualwear #womenstyle #trendingnow</span>
+                </div>
+            </div>
+        </div>
+    </div>
+ <script>
+        const feedContainer = document.querySelector('.post-feed');
+        let currentPosition = 0;
+        const postHeight = 700; // Approximate height of each post (video/image + padding/margins)
+
+        function scrollToNext() {
+            currentPosition += postHeight;
+            if (currentPosition >= feedContainer.scrollHeight - window.innerHeight) {
+                currentPosition = 0; // Reset to top
+            }
+            feedContainer.scrollTo({
+                top: currentPosition,
+                behavior: 'smooth'
+            });
+        }
+
+        setTimeout(() => setInterval(scrollToNext, 2000), 2000); // Start scrolling after 2s, then every 2s
+    </script>
+
+
+
+
+</body>
+</html>

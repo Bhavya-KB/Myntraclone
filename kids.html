@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kids</title>
+    <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./wishlist.html">
+  <link rel="stylesheet" href="./bag.html">
+  <link rel="stylesheet" href="./studio.html">
+  <link rel="stylesheet" href="./home.html">
+  <link rel="stylesheet" href="./women.html">
+  
+  
+  <!-- bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+
+  <!-- fontawsome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- favicon -->
+  <link rel="shortcut icon"
+    href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1fv8bHawmnXUEtWIkZgedAJT5NnI24ufXvw&s"
+    type="image/x-icon">
+</head>
+<body>
+     <!-- navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top ">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/Myntra_Logo.png"
+          alt="Logo" width="40" height="30" class="d-inline-block align-text-top ">
+
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 nav-underline ">
+          <!-- <li class="nav-item">
+                        <a style="color: black;" class="nav-link" href="#">Men</a>
+                    </li> -->
+          <!-- men -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="#" id="menDropdown" role="button">
+              Men
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Women -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="./women.html" id="menDropdown" role="button">
+              Women
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- kids -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="./kids.html" id="menDropdown" role="button">
+              Kids
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Home -->
+          <li class="nav-item dropdown mega-dropdown homess">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="./home.html" id="menDropdown" role="button">
+              Home
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Beauty -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="#" id="menDropdown" role="button">
+              Beauty
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+            <!-- GenZ -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="./genz.html" id="menDropdown" role="button">
+              GenZ
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Studio -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="./studio.html" id="menDropdown" role="button">
+              Studio
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+        
+
+        </ul>
+
+        <form class="d-flex">
+          <input class="form-control me-2" type="search" placeholder="Search for products" aria-label="Search">
+        </form>
+
+        <ul class="navbar-nav ">
+<!-- profile -->
+          <li class="nav-item position-relative">
+        <p style="color: black;"  class="nav-link" href="#">
+          <i class="fa-regular fa-user"></i><br>
+          Profile
+        </p>
+        <div class="profile-dropdown mt-1">
+          <div class="p-3">
+            <p class="profile-header mb-0">Hello Bhavya</p>
+            <p class="profile-subtext">6282801167</p>
+            <hr class="my-2">
+            <a class="dropdown-item" href="#">Orders</a>
+            <a class="dropdown-item" href="#">Wishlist</a>
+            <a class="dropdown-item" href="#">Gift Cards</a>
+            <a class="dropdown-item" href="#">Contact Us</a>
+            <a class="dropdown-item d-flex justify-content-between align-items-center" href="#">
+              Myntra Insider <span class="badge bg-danger text-white small">New</span>
+            </a>
+            <hr class="my-2">
+            <a class="dropdown-item" href="#">Myntra Credit</a>
+            <a class="dropdown-item" href="#">Coupons</a>
+            <a class="dropdown-item" href="#">Saved Cards</a>
+            <a class="dropdown-item" href="#">Saved VPA</a>
+            <a class="dropdown-item" href="#">Saved Addresses</a>
+            <hr class="my-2">
+            <a class="dropdown-item" href="#">Edit Profile</a>
+            <a class="dropdown-item" href="#">Logout</a>
+          </div>
+        </div>
+      </li>
+
+<!-- wishlist -->
+          <li class="nav-item">
+            <a style="color: black;" class="nav-link" href="./wishlist.html">
+              <i class="fa-regular fa-heart"></i><br>
+              Wishlist
+            </a>
+          </li>
+          <!-- bag -->
+          <li class="nav-item">
+            <a style="color: black;" class="nav-link" href="./bag.html">
+              <i class="fa-solid fa-bag-shopping"></i><br>
+              Bag
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+<!-- banner-section -->
+<div class="container-fluid kids-wrapper mt-5 pt-5">
+  <div id="genzCarousel" class="carousel slide" data-bs-ride="carousel">
+    
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#genzCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+      <button type="button" data-bs-target="#genzCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#genzCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <!-- Slides -->
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="kids-banner   shadow">
+          <div class="kids-image-container">
+            <img src="https://image.made-in-china.com/202f0j00sPrbkhYIJgcu/Wholesale-Kids-Dresses-Kids-Overalls-Suit-Clothes.jpg" alt="Trending Girl">
+          </div>
+          <div class="kids-text">
+            <img src="https://dtbtob4osa700.cloudfront.net/BrandsImages/21012020033805174_brlo.png" alt="">
+            <h2>Kids Wear</h2>
+            
+            <div class="kids-start">under ₹199 <i class="fas fa-arrow-right"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+       <div class="carousel-inner">
+     
+      <div class="carousel-item active">
+        <div class="kids-banner   shadow">
+          <div class="kids-image-container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSe3dkGwdACOGwEeIyQ_JHwCrSa4vg94UDpnxSyOsYmJUs5xJixK99-afri7NlFGyo6cI&usqp=CAU" alt="Trending Girl">
+          </div>
+          <div class="kids-text">
+            <img src="https://cdn.shopify.com/s/files/1/0562/4011/1678/files/US.PoloAssn_Kids__logo.png?v=1708582531" alt="">
+            <h2>Top Brands</h2>
+            <p>Min 40% off</p>
+            <div class="kids-start">STARTING ₹199 <i class="fas fa-arrow-right"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+    <div class="carousel-inner">
+    
+      <div class="carousel-item active">
+        <div class="kids-banner   shadow">
+          <div class="kids-image-container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1zNU4RZWqLYjOjYHXBf0VVjSRnnRex6XUN1Nasase2J4Jfrdx-MdetbCs_QMHc0_uDDs&usqp=CAU" alt="Trending Girl">
+          </div>
+          <div class="kids-text">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaSWcESSxD9MwfRnBLE4XgKK_gVI7XRJLEmg&s" alt="">
+            <h2>T-Shirts and Shorts</h2>
+            
+            <div class="kids-start">under ₹499 <i class="fas fa-arrow-right"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#genzCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#genzCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+</div>
+
+<!-- brands -->
+ <div class="container my-5">
+    <h3 class="text-dark fw-bold mb-4">FAVOURITE BRANDS</h3>
+    <div class="row justify-content-center">
+        <div class="col-auto">
+            <img src="https://indiantelevision.com/sites/default/files/styles/smartcrop_800x800/public/images/tv-images/2016/10/08/Untitled-1_15.jpg?itok=8Fclfj1g" alt="Allen Solly Junior" class="img-fluid rounded-circle border border-warning">
+        </div>
+        <div class="col-auto">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdouTzlM6CSRv8qAxqderx2k7mDoVJhkeHxg&s" alt="United Colors of Benetton" class="img-fluid rounded-circle border border-warning">
+        </div>
+        <div class="col-auto">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmecdUTVb7VI3iJVJeLyHL9sNf3LlQPfe7Pw&s" alt="Nauti Nati" class="img-fluid rounded-circle border border-warning">
+        </div>
+        <div class="col-auto">
+            <img src="https://cdn11.nnnow.com/web-images/logo/brands/uk/1550167114027/uk.png" alt="U.S. Polo Assn. Kids" class="img-fluid rounded-circle border border-warning">
+        </div>
+        <div class="col-auto">
+            <img src="https://dtbtob4osa700.cloudfront.net/BrandsImages/21012020033805174_brlo.png" alt="Mini Klub" class="img-fluid rounded-circle border border-warning">
+        </div>
+        <div class="col-auto">
+            <img src="https://cdn.shopify.com/s/files/1/0457/7519/2217/files/lilpicks500.png?height=628&pad_color=ffdae2&v=1613783715&width=1200" alt="Lilpicks" class="img-fluid rounded-circle border border-warning">
+        </div>
+        <div class="col-auto">
+            <img src="https://pbs.twimg.com/profile_images/875219234342580225/4fmaBSS0_400x400.jpg" alt="Peppermint" class="img-fluid rounded-circle border border-warning">
+        </div>
+        <div class="col-auto">
+            <img src="https://dtbtob4osa700.cloudfront.net/BrandsImages/12042023112025813_brlo.jpeg" alt="Gini & Jony" class="img-fluid rounded-circle border border-warning">
+        </div>
+        <div class="col-auto">
+            <img src="https://i.pinimg.com/736x/1f/9d/43/1f9d433d0453544d2ef60f79fd029c4d.jpg" alt="YK" class="img-fluid rounded-circle border border-warning">
+        </div>
+    </div>
+</div>
+
+
+<!-- brans-another -->
+ <div class="container my-5">
+    <h3 class="text-dark fw-bold mb-4">ICONIC BRANDS</h3>
+    <div class="row row-cols-1 row-cols-md-5 g-4">
+        <div class="col">
+            <div class="card border-0 bg-warning-subtle text-center">
+                <img src="https://i.pinimg.com/736x/56/03/bc/5603bc412d148a6fb5d03f830b819627.jpg" alt="H&M" class="card-img-top">
+                <div class="card-body p-2">
+                   <img height="20%" width="20%" src="https://interbrand.com/wp-content/uploads/2020/07/HM.svg" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card border-0 bg-warning-subtle text-center">
+                <img src="https://i.pinimg.com/564x/97/71/4f/97714fea09a73a38eed3160bb0cb155b.jpg" alt="Mango Kids" class="card-img-top">
+                <div class="card-body p-2">
+                   <img height="20%" width="20%" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCFeNrb_Tl0GIju4Ap6Gm5_4HxWxm1FysPag&s" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card border-0 bg-warning-subtle text-center">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfO2xOTfVdE-PaQknRlTTh7FseNr2zmtAiWJ2sir1YGK8QAci9PY2LUF8zL9j1mc5BZ0w&usqp=CAU" alt="Chicco" class="card-img-top">
+                <div class="card-body p-2">
+                   <img height="20%" width="20%" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPjbjr-kdHIdUCgxrStlAOkrgYo2diju5-Ng&s" alt="">
+                   
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card border-0 bg-warning-subtle text-center">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBKfVqohPpnv5dhSKUjJWq6b2D4qspbehUvQ&s" alt="Marks & Spencer" class="card-img-top">
+                <div class="card-body p-2">
+                    <img height="20%" width="20%" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSEEZZTZtY4keRb-cNubLO6ICPdTWtsbYzIA&s" alt="">
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card border-0 bg-warning-subtle text-center">
+                <img src="https://www.kristenfottaphotography.com/wp-content/uploads/2019/11/Children-playing-in-fall-leaves_1-683x1024.jpg" alt="Tommy Hilfiger" class="card-img-top">
+                <div class="card-body p-2">
+                   <img height="20%" width="20%" src="https://admin.pacificmalls.in/uploads/shopping/1738407769_Tommy%20H%20Logo.jpg" alt="">
+                  
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- another sections -->
+ <div class="container my-5">
+    <h3 class="text-dark fw-bold mb-4">FASHION & ESSENTIALS</h3>
+    <div class="row row-cols-1 row-cols-md-5 g-4">
+        <div class="col">
+            <div class="card border-0 text-center position-relative">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR49lz6epTQsD8AkbTTbkSZHy7udUac4SIYrn5TQHMFVh4nU5Ck2oyFGWoXUc4MZpgfk2g&usqp=CAU" alt="Protective Masks" class="card-img-top">
+                <div class="card-body p-2">
+                    <h6 class="card-title mb-0">PROTECTIVE MASKS</h6>
+                </div>
+              
+            </div>
+        </div>
+        <div class="col">
+            <div class="card border-0 text-center position-relative">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2tLaj8v7VM8k_b2qxho-GfkU2L0kalcMWMw&s" alt="Baby Care" class="card-img-top">
+                <div class="card-body p-2">
+                    <h6 class="card-title mb-0">+ BABY CARE</h6>
+                </div>
+             
+            </div>
+        </div>
+        <div class="col">
+            <div class="card border-0 text-center position-relative">
+                <img src="https://pangaia.com/cdn/shop/products/Kids-Organic-Cotton-Long-Shorts-Navy-Blue-1_a2573773-a9fa-40ec-86b4-667aeb058bc3.jpg?crop=center&height=1999&v=1724362328&width=1500" alt="Shorts" class="card-img-top">
+                <div class="card-body p-2">
+                    <h6 class="card-title mb-0">+ SHORTS</h6>
+                </div>
+                <div class="position-absolute top-0 start-0 m-2">
+                    <img src="https://via.placeholder.com/30" alt="Cloud" class="me-1">
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div class="card border-0 text-center position-relative">
+                <img src="https://m.media-amazon.com/images/I/41-h9PH1-zL._UY1100_.jpg" alt="Value Packs & Sets" class="card-img-top">
+                <div class="card-body p-2">
+                    <h6 class="card-title mb-0">+ VALUE PACKS & SETS</h6>
+                </div>
+               
+            </div>
+        </div>
+        <div class="col">
+            <div class="card border-0 text-center position-relative">
+                <img src="https://m.media-amazon.com/images/I/81gdEYarNbL._UY1100_.jpg" alt="Sleepwear & Innerwear" class="card-img-top">
+                <div class="card-body p-2">
+                    <h6 class="card-title mb-0">+ SLEEPWEAR & INNERWEAR</h6>
+                    <span class="badge bg-primary text-white">NEW</span>
+                </div>
+               
+            </div>
+        </div>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-5 g-4">
+        <div class="col">
+            <div class="card border-0 text-center position-relative">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAWxs4m5v5nnR3jpJ0Bgq9ko8eEUmFON6BCIfw9YEcVzBSCTOE5yEv0nyNqpPEhcz3gg8&usqp=CAU" alt="Protective Masks" class="card-img-top">
+                <div class="card-body p-2">
+                    <h6 class="card-title mb-0">Ethnic wear</h6>
+                </div>
+              
+            </div>
+        </div>
+        <div class="col">
+            <div class="card border-0 text-center position-relative">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLdfqwLkqDM1CUE1HSlyrTIi9VhLJCsoNEng&s" alt="Baby Care" class="card-img-top">
+                <div class="card-body p-2">
+                    <h6 class="card-title mb-0">Onesies</h6>
+                </div>
+             
+            </div>
+        </div>
+        <div class="col">
+            <div class="card border-0 text-center position-relative">
+                <img src="https://staranddaisy.in/wp-content/uploads/2024/02/Jh520yl-gallery-6.jpg" alt="Shorts" class="card-img-top">
+                <div class="card-body p-2">
+                    <h6 class="card-title mb-0">Flip Flop Sandals</h6>
+                </div>
+              
+            </div>
+        </div>
+        <div class="col">
+            <div class="card border-0 text-center position-relative">
+                <img src="https://m.media-amazon.com/images/I/41-h9PH1-zL._UY1100_.jpg" alt="Value Packs & Sets" class="card-img-top">
+                <div class="card-body p-2">
+                    <h6 class="card-title mb-0">+ VALUE PACKS & SETS</h6>
+                </div>
+               
+            </div>
+        </div>
+        <div class="col">
+            <div class="card border-0 text-center position-relative">
+                <img src="https://theyayacafe.com/wp-content/uploads/2023/05/2-300x400.jpg" alt="Sleepwear & Innerwear" class="card-img-top">
+                <div class="card-body p-2">
+                    <h6 class="card-title mb-0">Tshirts and Tops</h6>
+                  
+                </div>
+               
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+<!-- kidshome -->
+ <div class="container my-5">
+    <h3 class="text-dark fw-bold mb-4">THE KIDS SPACE</h3>
+    <div class="row row-cols-1 row-cols-md-2 g-4">
+        <div class="col">
+            <div class="card border-0 text-center position-relative">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-IDdjKbNVLq4G1gLYx3vPYDnKiVjmEUTOnf1QLBE220nk_tEGTULjpYhXElC-WkmfnPc&usqp=CAU" alt="Bathroom Essentials" class="card-img-top">
+                 <div class="card-body mt-4 p-2 position-absolute" style="top: -20px; left: 50%; transform: translateX(-50%); background-color: white; padding: 10px; border-radius: 5px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+                    <h6 class="card-title mb-0">BATHROOM ESSENTIALS</h6>
+                    <p class="text-muted mb-0">+ EXPLORE</p>
+                </div>
+    
+            </div>
+        </div>
+       <div class="col">
+    <div class="card border-0 text-center position-relative">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_TY-xrqnL5uNGfNGMrGFsRzLAuyNCgtXgDg&s" alt="Home Linen & Decor" class="card-img-top">
+        <div class="card-body mt-4 p-2 position-absolute" style="top: -20px; left: 50%; transform: translateX(-50%); background-color: white; padding: 10px; border-radius: 5px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
+            <h6 class="card-title mb-0">HOME LINEN & DECOR</h6>
+            <p class="text-muted mb-0">+ EXPLORE</p>
+        </div>
+    </div>
+</div>
+    </div>
+</div>
+
+<!-- footer -->
+ <footer class="bg-light pt-5 border-top">
+  <div class="container">
+    <div class="row gy-4">
+
+      <!-- Column 1 -->
+      <div class="col-sm-6 col-md-3">
+        <h6 class="text-uppercase fw-bold small">Online Shopping</h6>
+        <ul class="list-unstyled">
+          <li>Men</li>
+          <li>Women</li>
+          <li>Kids</li>
+          <li>Home</li>
+          <li>Beauty</li>
+          <li>Genz</li>
+          <li>Gift Cards</li>
+          <li>Myntra Insider</li>
+        </ul>
+
+        <div class="col-sm-6 col-md-3">
+        <h6 class="text-uppercase fw-bold small">Useful Links</h6>
+        <ul class="list-unstyled">
+          <li>Blog</li>
+          <li>Careers</li>
+          <li>Site Map</li>
+          <li>Corporate Information</li>
+          <li>Whitehat</li>
+          <li>Cleartrip</li>
+          <li>Myntra Global</li>
+        </ul>
+      </div>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="col-sm-6 col-md-3">
+        <h6 class="text-uppercase fw-bold small">Customer Policies</h6>
+        <ul class="list-unstyled">
+          <li>Contact Us</li>
+          <li>FAQ</li>
+          <li>T&C</li>
+          <li>Terms Of Use</li>
+          <li>Track Orders</li>
+          <li>Shipping</li>
+          <li>Cancellation</li>
+          <li>Returns</li>
+          <li>Privacy Policy</li>
+          <li>Grievance Redressal</li>
+        </ul>
+      </div>
+
+      <!-- Column 3 -->
+      
+
+      <!-- Column 4 -->
+      <div class="col-sm-6 col-md-3">
+  <h6 class="text-uppercase fw-bold small">Experience Myntra App on Mobile</h6>
+  <div class="mb-3 d-flex gap-2">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" width="130" height="40">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS17Dlfop0XoXj0yd3Q_B_io3z4W6koxAOpYg&s" alt="App Store" width="130" height="40">
+  </div>
+
+  <h6 class="text-uppercase fw-bold small">Keep in Touch</h6>
+  <div class="d-flex gap-2">
+    <a href="#" class="text-dark"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" class="text-dark"><i class="fab fa-twitter"></i></a>
+    <a href="#" class="text-dark"><i class="fab fa-youtube"></i></a>
+    <a href="#" class="text-dark"><i class="fab fa-instagram"></i></a>
+  </div>
+</div>
+
+<div class="col-sm-6 col-md-3">
+     <div class="d-flex align-items-end mb-3">
+        <img src="https://st2.depositphotos.com/2036511/8608/v/450/depositphotos_86088600-stock-illustration-silver-original-product-button.jpg" class="me-2 mt-1" alt="original" width="20%" height="20%">
+        <div>
+          <strong>100% ORIGINAL</strong> guarantee for <br> all products at myntra.com
+        </div>
+      </div>
+
+      <div class="d-flex align-items-start">
+        <img src="https://img.icons8.com/ios/24/000000/return-purchase.png" class="me-2 mt-1" alt="return">
+        <div>
+          <strong>Return within 14 days</strong> of <br> receiving your order
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+    <hr class="my-4">
+
+<div class="container">
+  <div class="d-flex flex-column flex-md-row justify-content-between align-items-center small text-muted py-3">
+    <p class="mb-1 mb-md-0">In case of any concern contact us</p>
+    <p class="mb-1 mb-md-0">© 2025 www.myntra.com. All rights reserved.</p>
+    <p class="mb-0">A Flipkart company</p>
+  </div>
+</div>
+
+<hr>
+<p>
+    MYNTRA FOR KIDS:
+ IRRESISTIBLY COOL AND COMFORTABLE
+It is all fun and frolic when it comes to online shopping for kids at Myntra. We bring you an exhaustive lineup of children’s dresses, accessories and footwear for all occasions. We understand the amount of care which goes into raising a child. Therefore at Myntra, we have taken all efforts to bring you top-notch local and international kids’ brands. You don’t have to step into a kids’ store anymore, or browse through several kids’ online shopping sites. You will find the best price kids’ products of the highest quality right here. You can do all your online shopping for kids at Myntra without any worries.
+
+MYNTRA: THE ONE-STOP KIDS’ SHOP <br>
+Myntra brings you a wide range of the latest kids’ dress collection as well as accessories, footwear and more. Browse through our exhaustive collection to learn why we are a single-destination kids’ shop, where you can find everything you need for your precious one.
+
+Children’s clothing – We bring you the finest collection of children’s clothing online for all occasions. Dress your children in smart printed T-shirts and tops, paired with jeans and trousers. Our trendy, summery collections include shorts and skirts of all varieties. Opt for cute children’s dresses from our kids’ store. You will find many party options from our kids’ dress collection including sequined, shimmery and other embellished versions. Keep your babies warm and comfortable in rompers and sleep wear. Your kids’ shopping should include some ethnic wear for festivals. Choose from a fine range of lehenga-cholis, kurta-pyjamas, sherwanis and more. Stock up on sweaters, jackets and sweatshirts for the winters. Track pants and tracksuits work well for training and sports.
+Children’s footwear – Your kids’ online shopping is not complete without footwear. Check out sneakers and sports shoes at Myntra for boys and girls which feature comfortable fits to keep them active through the day. Your daughters can keep their feet comfortable in beautifully crafted footwear such as Mary Janes, heels, wedges, ballerinas and woven flats. We also feature very functional footwear for boys in our kids’ shopping range such as sandals, clogs, slip-on shoes and tennis shoes. Buy colourful boots for rainy days and flip-flops for the next trip to the beach.
+Children’s accessories – Your kid’s outfit is not complete without the addition of smart accessories from our kids’ online store. School-going children would love our cool versions of school bags and backpacks. Our colourful printed sunglasses and dial watches add to their cuteness factor. Your little girls are surely going to love our collection of fancy hairbands and hair clips.
+Make sure you bring home fun, printed merchandise featuring your child’s favourite characters from DC Comics and Marvel studios. They can now glide along with Spiderman, and pack a punch with Thor or the Incredible Hulk. They can battle the dark forces with the Justice League, flying high with Superman, geared up with Batman, and jumping around with Flash or Wonder Woman. You can check out a variety of cool kids’ T-shirts jackets, joggers, footwear, bath towels, socks, action figures and play sets in this category.
+
+THE MOST CONVENIENT KID’S ONLINE STORE
+Compared with other kids’ online shopping sites, Myntra is one of the most convenient places for purchasing everything that a kid needs. With simplified browsing, selection and payment procedures, you are bound to enjoy your kids’ online shopping experience. And we are not just a kids’ store. You can buy great quality merchandise for men and women as well from the comfort of your home.
+</p>
+</footer>
+
+
+
+</body>
+</html>

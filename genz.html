@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genz</title>
+    <link rel="stylesheet" href="./index.html">
+    <link rel="stylesheet" href="./bag.html">
+    <link rel="stylesheet" href="./studio.html">
+    <link rel="stylesheet" href="./wishlist.html">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./home.html">
+    <link rel="stylesheet" href="./kids.html">
+
+      <!-- bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+
+    <!-- fontawsome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- favicon -->
+    <link rel="shortcut icon"
+        href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1fv8bHawmnXUEtWIkZgedAJT5NnI24ufXvw&s"
+        type="image/x-icon">
+       
+</head>
+<body>
+    <!-- navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top ">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/bc/Myntra_Logo.png"
+          alt="Logo" width="40" height="30" class="d-inline-block align-text-top ">
+
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 nav-underline ">
+          <!-- <li class="nav-item">
+                        <a style="color: black;" class="nav-link" href="#">Men</a>
+                    </li> -->
+          <!-- men -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="#" id="menDropdown" role="button">
+              Men
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Women -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="#" id="menDropdown" role="button">
+              Women
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- kids -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="./kids.html" id="menDropdown" role="button">
+              Kids
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Home -->
+          <li class="nav-item dropdown mega-dropdown homess">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="./home.html" id="menDropdown" role="button">
+              Home
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Beauty -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="#" id="menDropdown" role="button">
+              Beauty
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+            <!-- GenZ -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="./genz.html" id="menDropdown" role="button">
+              GenZ
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Studio -->
+          <li class="nav-item dropdown mega-dropdown">
+            <a style="color: black;" class="nav-link dropdown-toggle" href="./studio.html" id="menDropdown" role="button">
+              Studio
+            </a>
+
+            <div class="dropdown-menu mega-menu p-4" aria-labelledby="menDropdown">
+              <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Topwear</h6>
+                  <a class="dropdown-item" href="#">T-Shirts</a>
+                  <a class="dropdown-item" href="#">Casual Shirts</a>
+                  <a class="dropdown-item" href="#">Sweatshirts</a>
+                  <hr>
+                  <h6 class="text-danger">Indian & Festive Wear</h6>
+                  <a class="dropdown-item" href="#">Kurtas & Kurta Sets</a>
+                  <a class="dropdown-item" href="#">Nehru Jackets</a>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Bottomwear</h6>
+                  <a class="dropdown-item" href="#">Jeans</a>
+                  <a class="dropdown-item" href="#">Trousers</a>
+                  <hr>
+                  <h6 class="text-danger">Innerwear & Sleepwear</h6>
+                  <a class="dropdown-item" href="#">Boxers</a>
+                  <a class="dropdown-item" href="#">Sleepwear</a>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Footwear</h6>
+                  <a class="dropdown-item" href="#">Sports Shoes</a>
+                  <a class="dropdown-item" href="#">Casual Shoes</a>
+                  <hr>
+                  <h6 class="text-danger">Accessories</h6>
+                  <a class="dropdown-item" href="#">Belts</a>
+                  <a class="dropdown-item" href="#">Wallets</a>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                  <h6 class="text-danger">Grooming</h6>
+                  <a class="dropdown-item" href="#">Personal Care</a>
+                  <a class="dropdown-item" href="#">Deodorants</a>
+                </div>
+              </div>
+            </div>
+          </li>
+        
+        </ul>
+
+        <form class="d-flex">
+          <input class="form-control me-2" type="search" placeholder="Search for products" aria-label="Search">
+        </form>
+
+        <ul class="navbar-nav ">
+<!-- profile -->
+          <li class="nav-item position-relative">
+        <p style="color: black;"  class="nav-link" href="#">
+          <i class="fa-regular fa-user"></i><br>
+          Profile
+        </p>
+        <div class="profile-dropdown mt-1">
+          <div class="p-3">
+            <p class="profile-header mb-0">Hello Bhavya</p>
+            <p class="profile-subtext">6282801167</p>
+            <hr class="my-2">
+            <a class="dropdown-item" href="#">Orders</a>
+            <a class="dropdown-item" href="#">Wishlist</a>
+            <a class="dropdown-item" href="#">Gift Cards</a>
+            <a class="dropdown-item" href="#">Contact Us</a>
+            <a class="dropdown-item d-flex justify-content-between align-items-center" href="#">
+              Myntra Insider <span class="badge bg-danger text-white small">New</span>
+            </a>
+            <hr class="my-2">
+            <a class="dropdown-item" href="#">Myntra Credit</a>
+            <a class="dropdown-item" href="#">Coupons</a>
+            <a class="dropdown-item" href="#">Saved Cards</a>
+            <a class="dropdown-item" href="#">Saved VPA</a>
+            <a class="dropdown-item" href="#">Saved Addresses</a>
+            <hr class="my-2">
+            <a class="dropdown-item" href="#">Edit Profile</a>
+            <a class="dropdown-item" href="#">Logout</a>
+          </div>
+        </div>
+      </li>
+
+<!-- wishlist -->
+
+          <li class="nav-item">
+            <a style="color: black;" class="nav-link" href="./wishlist.html">
+              <i class="fa-regular fa-heart"></i><br>
+              Wishlist
+            </a>
+          </li>
+          <!-- bag -->
+          <li class="nav-item">
+            <a style="color: black;" class="nav-link" href="./bag.html">
+              <i class="fa-solid fa-bag-shopping"></i><br>
+              Bag
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  
+  <!-- main section -->
+
+
+<div class="container-fluid genz-wrapper mt-5 pt-5">
+  <div id="genzCarousel" class="carousel slide" data-bs-ride="carousel">
+    
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#genzCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+      <button type="button" data-bs-target="#genzCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#genzCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <!-- Slides -->
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <div class="genz-banner   shadow">
+          <div class="genz-image-container">
+            <img src="https://assets.myntassets.com/dpr_1.5,q_60,w_400,c_limit,fl_progressive/assets/images/2025/MARCH/6/L472seNB_0967e95f879b416385a4f2f5abbac164.jpg" alt="Trending Girl">
+          </div>
+          <div class="genz-text">
+            <h2>TRENDING TOPS & T-SHIRTS</h2>
+            <p>Baby Tees, Corsets & More</p>
+            <div class="genz-start">STARTING ₹199 <i class="fas fa-arrow-right"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <div class="genz-banner shadow">
+          <div class="genz-image-container">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFYj3RK8reoYVoUtbZEBLv7BjHI3D4LK-DLpPeikWGlpnRozCNFTyk5LHXmODOAWTFRq8&usqp=CAU">
+          </div>
+          <div class="genz-text">
+            <h2>STYLISH JACKETS</h2>
+            <p>Layer Up in Style</p>
+            <div class="genz-start">STARTING ₹499 <i class="fas fa-arrow-right"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item">
+        <div class="genz-banner shadow">
+          <div class="genz-image-container">
+            <img src="https://stitch.org.in/wp-content/uploads/2024/04/17137624303871371152664708185523-1200x1920.jpg" alt="Slide 3">
+          </div>
+          <div class="genz-text">
+            <h2>FRESH ARRIVALS</h2>
+            <p>Trendy Picks for Summer</p>
+            <div class="genz-start">STARTING ₹299 <i class="fas fa-arrow-right"></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#genzCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#genzCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+</div>
+
+<!-- Promo Section -->
+ <div class="container-fluid py-4">
+    <div class="row g-3">
+      <!-- First Promo -->
+      <div class="col-md-6">
+        <div class="promo-section h-100 d-flex align-items-center">
+          <div class="d-flex align-items-center">
+            <img src="./media/Arjun-Kapoor-and-Khushi-Kapoor-come-together-for-620-354x199-removebg-preview.png" class="promo-image me-3" alt="Models">
+            <div>
+              <h4 class="mb-1">EXTRA ₹200 OFF</h4>
+              <p class="coupon-text mb-1">On Your 1<sup>st</sup> Trendy Fwd Fits</p>
+ 
+            </div>
+                         <div class="code-box">USE CODE: FWDNEW200</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Second Promo -->
+      <div class="col-md-6">
+        <div class="promo-section h-100 d-flex align-items-center" >
+          <div class="d-flex align-items-center justify-content-center w-100">
+            <h1  class="promos me-3"style="font-size: 5rem; " >fwd</h1>
+            <div>
+              <h4 class="promos mb-0 fw-bold">DOWNLOAD</h4>
+              <p style="font-size: 150%;" class="mb-0 fw-bold">THE APP</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<!-- cards -->
+ <section class="container-fluid my-5">
+  <h3 class="fw-bold text-uppercase mb-4 text-center">Biggest Deals on Top Drips</h3>
+  <div class="row g-4 justify-content-center">
+
+    <!-- Card 1 -->
+    <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+      <div class="card border-4 border-primary">
+        <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcR8iVXqsLCTLdWKDpvZ8dGiWOzTmMIwEO4mYfCEe3UUp6sippIb5vtRiZcin5WFwCYo5z-ajrwbWzXhxV9xRx6Z5r4AoXTYN7sfMNVpYNrh" class="card-img-top" alt="Floral Dresses">
+        <div class="card-body text-center p-2 bg-primary text-white">
+          <h6 class="mb-0 fw-bold text-uppercase">Floral Dresses</h6>
+          <small>Starting ₹199</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+      <div class="card border-4 border-primary">
+        <img src="https://thalasiknitfab.com/cdn/shop/files/TTS_661_ANIME_wOMEN_490x.progressive.jpg?v=1696401980" class="card-img-top" alt="Oversized Tees">
+        <div class="card-body text-center p-2 bg-primary text-white">
+          <h6 class="mb-0 fw-bold text-uppercase">Oversized Tees</h6>
+          <small>Starting ₹199</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+      <div class="card border-4 border-primary">
+        <img src="https://sassafras.in/cdn/shop/products/SFSKRT30303-1.jpg?v=1751457517" class="card-img-top" alt="Pencil Skirts">
+        <div class="card-body text-center p-2 bg-primary text-white">
+          <h6 class="mb-0 fw-bold text-uppercase">Pencil Skirts</h6>
+          <small>Starting ₹299</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+      <div class="card border-4 border-primary">
+        <img src="https://images.meesho.com/images/products/302835440/jyveh_512.webp" class="card-img-top" alt="Mini Skirts">
+        <div class="card-body text-center p-2 bg-primary text-white">
+          <h6 class="mb-0 fw-bold text-uppercase">Mini Skirts</h6>
+          <small>Starting ₹299</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+      <div class="card border-4 border-primary">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ1xBeFWBn8kt4R9mKvKHHG6d_k-KhN0ZUuzYbeVGwrDLSQJgCz7khUjiH7o9dk5hS6QKc&usqp=CAU" class="card-img-top" alt="Baggy Jeans">
+        <div class="card-body text-center p-2 bg-primary text-white">
+          <h6 class="mb-0 fw-bold text-uppercase">Baggy Jeans</h6>
+          <small>Starting ₹399</small>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+   <div class="row g-4 justify-content-center mt-4">
+
+    <!-- Card 1 -->
+    <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+      <div class="card border-4 border-primary">
+        <img src="https://www.vastranand.in/cdn/shop/files/3_eed99c90-6ece-4820-8bde-486a16193b68.jpg?v=1743074411" class="card-img-top" alt="Floral Dresses">
+        <div class="card-body text-center p-2 bg-primary text-white">
+          <h6 class="mb-0 fw-bold text-uppercase">Maxi Dresses</h6>
+          <small>Starting ₹399</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+      <div class="card border-4 border-primary">
+        <img src="https://images.meesho.com/images/products/504896200/jojcu_512.webp" class="card-img-top" alt="Oversized Tees">
+        <div class="card-body text-center p-2 bg-primary text-white">
+          <h6 class="mb-0 fw-bold text-uppercase">Cargo Trousers</h6>
+          <small>Starting ₹399</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+      <div class="card border-4 border-primary">
+        <img src="https://images.asos-media.com/products/cotton-on-box-fit-short-sleeve-shirt-in-summer-yellow-dobby/208916613-1-summeryellowdobby?$n_640w$&wid=513&fit=constrain" class="card-img-top" alt="Pencil Skirts">
+        <div class="card-body text-center p-2 bg-primary text-white">
+          <h6 class="mb-0 fw-bold text-uppercase">Boxy Fit shirts</h6>
+          <small>Starting ₹299</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+      <div class="card border-4 border-primary">
+        <img src="https://images.meesho.com/images/products/382975102/v9g2o_512.webp" class="card-img-top" alt="Mini Skirts">
+        <div class="card-body text-center p-2 bg-primary text-white">
+          <h6 class="mb-0 fw-bold text-uppercase">Graphic Shirts</h6>
+          <small>Starting ₹299</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="col-6 col-sm-4 col-md-3 col-lg-2">
+      <div class="card border-4 border-primary">
+        <img src="https://eb4l.com/cdn/shop/files/khakishort_1.jpg?v=1728392516" class="card-img-top" alt="Baggy Jeans">
+        <div class="card-body text-center p-2 bg-primary text-white">
+          <h6 class="mb-0 fw-bold text-uppercase">Barmuda Shorts</h6>
+          <small>Starting ₹399</small>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- footer -->
+ <footer class="bg-light pt-5 border-top">
+  <div class="container">
+    <div class="row gy-4">
+
+      <!-- Column 1 -->
+      <div class="col-sm-6 col-md-3">
+        <h6 class="text-uppercase fw-bold small">Online Shopping</h6>
+        <ul class="list-unstyled">
+          <li>Men</li>
+          <li>Women</li>
+          <li>Kids</li>
+          <li>Home</li>
+          <li>Beauty</li>
+          <li>Genz</li>
+          <li>Gift Cards</li>
+          <li>Myntra Insider</li>
+        </ul>
+
+        <div class="col-sm-6 col-md-3">
+        <h6 class="text-uppercase fw-bold small">Useful Links</h6>
+        <ul class="list-unstyled">
+          <li>Blog</li>
+          <li>Careers</li>
+          <li>Site Map</li>
+          <li>Corporate Information</li>
+          <li>Whitehat</li>
+          <li>Cleartrip</li>
+          <li>Myntra Global</li>
+        </ul>
+      </div>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="col-sm-6 col-md-3">
+        <h6 class="text-uppercase fw-bold small">Customer Policies</h6>
+        <ul class="list-unstyled">
+          <li>Contact Us</li>
+          <li>FAQ</li>
+          <li>T&C</li>
+          <li>Terms Of Use</li>
+          <li>Track Orders</li>
+          <li>Shipping</li>
+          <li>Cancellation</li>
+          <li>Returns</li>
+          <li>Privacy Policy</li>
+          <li>Grievance Redressal</li>
+        </ul>
+      </div>
+
+      <!-- Column 3 -->
+      
+
+      <!-- Column 4 -->
+      <div class="col-sm-6 col-md-3">
+  <h6 class="text-uppercase fw-bold small">Experience Myntra App on Mobile</h6>
+  <div class="mb-3 d-flex gap-2">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play" width="130" height="40">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS17Dlfop0XoXj0yd3Q_B_io3z4W6koxAOpYg&s" alt="App Store" width="130" height="40">
+  </div>
+
+  <h6 class="text-uppercase fw-bold small">Keep in Touch</h6>
+  <div class="d-flex gap-2">
+    <a href="#" class="text-dark"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" class="text-dark"><i class="fab fa-twitter"></i></a>
+    <a href="#" class="text-dark"><i class="fab fa-youtube"></i></a>
+    <a href="#" class="text-dark"><i class="fab fa-instagram"></i></a>
+  </div>
+</div>
+
+<div class="col-sm-6 col-md-3">
+     <div class="d-flex align-items-end mb-3">
+        <img src="https://st2.depositphotos.com/2036511/8608/v/450/depositphotos_86088600-stock-illustration-silver-original-product-button.jpg" class="me-2 mt-1" alt="original" width="20%" height="20%">
+        <div>
+          <strong>100% ORIGINAL</strong> guarantee for <br> all products at myntra.com
+        </div>
+      </div>
+
+      <div class="d-flex align-items-start">
+        <img src="https://img.icons8.com/ios/24/000000/return-purchase.png" class="me-2 mt-1" alt="return">
+        <div>
+          <strong>Return within 14 days</strong> of <br> receiving your order
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+
+    <hr class="my-4">
+
+<div class="container">
+  <div class="d-flex flex-column flex-md-row justify-content-between align-items-center small text-muted py-3">
+    <p class="mb-1 mb-md-0">In case of any concern contact us</p>
+    <p class="mb-1 mb-md-0">© 2025 www.myntra.com. All rights reserved.</p>
+    <p class="mb-0">A Flipkart company</p>
+  </div>
+</div>
+</footer>
+
+
+
+    
+
+</body>
+</html>
